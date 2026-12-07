@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teaware · A catalog of makers and shops</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <p class="eyebrow">A private catalog</p>
+    <h1>Teaware</h1>
+    <p class="lede" id="lede"></p>
+  </header>
+
+  <div class="toolbar">
+    <button class="filters-toggle" id="filters-toggle" aria-expanded="false" aria-controls="filters">Filters <span id="active-count"></span></button>
+    <label class="search">
+      <span class="visually-hidden">Search shops and makers</span>
+      <input id="search" type="search" placeholder="Search shops, makers, styles…" autocomplete="off">
+    </label>
+    <p class="result-count" id="result-count" aria-live="polite"></p>
+    <label class="sort">
+      <span>Sort</span>
+      <select id="sort">
+        <option value="name">Name</option>
+        <option value="country">Country</option>
+        <option value="price">Price</option>
+        <option value="artists">Number of makers</option>
+        <option value="trust">Reputation</option>
+      </select>
+    </label>
+    <div class="view-toggle" role="group" aria-label="Layout">
+      <button id="view-grid" aria-pressed="true" title="Grid">Grid</button>
+      <button id="view-list" aria-pressed="false" title="List">List</button>
+    </div>
+  </div>
+
+  <div class="layout">
+    <aside class="filters" id="filters" aria-label="Filters">
+      <div class="filters-head">
+        <h2>Refine</h2>
+        <button class="link-button" id="clear">Clear all</button>
+        <button class="drawer-close" id="filters-close">Done</button>
+      </div>
+      <div id="filter-groups"></div>
+    </aside>
+    <main>
+      <ul class="shops grid" id="shops"></ul>
+      <p class="empty-state" id="empty-state" hidden>No shops match. <button class="link-button" id="clear-2">Clear filters</button></p>
+    </main>
+  </div>
+
+  <footer class="colophon">Compiled from bookmarks · <span id="updated"></span></footer>
+
+  <script src="shops.js"></script>
+  <script src="filter.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
