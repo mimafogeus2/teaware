@@ -4,7 +4,7 @@
 // trust: reputation verdict (good / mixed / poor / unknown); ratings: review scores with their source pages; reputation: one-line community summary.
 // DROPPED_BOOKMARKS: bookmarks left out on purpose (dead links), so they aren't reported as new.
 
-const CATALOG_UPDATED = "2026-12-07";
+const CATALOG_UPDATED = "2026-12-10";
 
 const DROPPED_BOOKMARKS = [
   {
@@ -8576,6 +8576,1843 @@ const SHOPS = [
       }
     ],
     "image": "images/yijiuan-studio-com.jpg",
+    "bookmarks": []
+  },
+  {
+    "key": "taiwanteacrafts.com",
+    "name": "Taiwan Tea Crafts",
+    "url": "https://www.taiwanteacrafts.com/shop/product-category/teaware/artisan-potter-galleries/",
+    "status": "ok",
+    "country": "Taiwan",
+    "sellerType": "teashop",
+    "items": [
+      "teapot",
+      "gaiwan",
+      "cup",
+      "pitcher",
+      "chawan",
+      "accessories"
+    ],
+    "traditions": [
+      "gongfu"
+    ],
+    "materials": [
+      "stoneware",
+      "wood-fired"
+    ],
+    "price": 2,
+    "handmade": "mixed",
+    "empty": false,
+    "sellsTea": true,
+    "vintage": false,
+    "description": "Taiwanese oolong seller with a teaware line of small wood-fired teapots, gaiwans, pitchers and cups, credited by name to Taichung potter Master Zhang, plus Da Bai and Master Zhuang.",
+    "trust": "unknown",
+    "ratings": [],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Master Zhang",
+        "url": "https://www.taiwanteacrafts.com/product/master-zhangs-wood-fired-golden-mist-round-fang-gu-teapot-with-black-knob-200-ml/",
+        "note": "snake-kiln wood-fired gongfu teapots, Taichung, studied under Bai Zong-Ping"
+      },
+      {
+        "name": "Da Bai",
+        "url": "https://www.taiwanteacrafts.com/product/da-bais-qing-green-glaze-handmade-low-gaiwan-60-ml/",
+        "note": "glazed gaiwans, teapots and pitchers, Taiwanese"
+      },
+      {
+        "name": "Master Zhuang",
+        "url": "https://www.taiwanteacrafts.com/product/master-zhuangs-overglazed-wood-fired-chawan/",
+        "note": "wood-fired chawan, Taiwanese"
+      }
+    ],
+    "image": "images/taiwanteacrafts-com.jpg",
+    "bookmarks": []
+  },
+  {
+    "key": "yixingteapot.art",
+    "name": "Siyutao (Zisha Art Gallery)",
+    "url": "https://yixingteapot.art/collections/100-full-handmade-yixing-teapot",
+    "status": "ok",
+    "country": "China",
+    "sellerType": "gallery",
+    "items": [
+      "teapot",
+      "cup"
+    ],
+    "traditions": [
+      "gongfu"
+    ],
+    "materials": [
+      "yixing"
+    ],
+    "price": 3,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Dingshu, Yixing gallery selling half- and fully-handmade zisha teapots by named family and represented artists, from about $160 to collector pieces over $10,000.",
+    "trust": "unknown",
+    "ratings": [
+      {
+        "source": "Site reviews",
+        "rating": 5,
+        "scale": 5,
+        "count": 27,
+        "url": "https://yixingteapot.art/"
+      }
+    ],
+    "reputation": "Active vendor on TeaForum since 2025, but only self-promotion threads found, with no independent buyer reports.",
+    "reputationUrl": "https://www.teaforum.org/viewtopic.php?t=2814",
+    "artists": [
+      {
+        "name": "Jing Ren",
+        "url": "https://yixingteapot.art/products/teapot-artwork-han-wa",
+        "note": "fully handmade zisha teapots, Yixing"
+      },
+      {
+        "name": "Yuan Ting",
+        "url": "https://yixingteapot.art/products/wen-dan-225ml",
+        "note": "half-handmade zisha teapots, Yixing"
+      },
+      {
+        "name": "Qian Xiaojun",
+        "url": "https://yixingteapot.art/products/teapot-wu-piao",
+        "note": "National Senior Arts and Crafts Artist, collector zisha, Yixing"
+      }
+    ],
+    "image": "images/yixingteapot-art.jpg",
+    "bookmarks": []
+  },
+  {
+    "key": "realzisha.com",
+    "name": "RealZiSha",
+    "url": "https://www.realzisha.com/",
+    "status": "ok",
+    "country": "China",
+    "sellerType": "gallery",
+    "items": [
+      "teapot"
+    ],
+    "traditions": [
+      "gongfu"
+    ],
+    "materials": [
+      "yixing"
+    ],
+    "price": 3,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Family-run Yixing web store linked to the Cao family, selling only fully handmade zisha teapots, each credited to a named craftsman, from about $173.",
+    "trust": "unknown",
+    "ratings": [
+      {
+        "source": "Site reviews",
+        "rating": 5,
+        "scale": 5,
+        "count": 531,
+        "url": "https://www.realzisha.com/"
+      }
+    ],
+    "reputation": "TeaForum thread ties the operators to grandmaster Cao Yalin's family; one commenter calls the store a middleman rather than a studio.",
+    "reputationUrl": "https://www.teaforum.org/viewtopic.php?t=2653",
+    "artists": [
+      {
+        "name": "Zhang Huan",
+        "url": "https://www.realzisha.com/products/han-tang-shi-piao-汉堂石瓢-199-6ml-da-shui-tan-zi-ni-大水潭紫泥-by-our-craftsman-zhang-huan-张欢",
+        "note": "fully handmade zisha shi piao and ban yue, Yixing"
+      },
+      {
+        "name": "Gu Xiao Ming",
+        "url": "https://www.realzisha.com/products/云炉-yun-lu-heavenly-cauldron-176-6ml-zhi-ma-duan-芝麻段泥-by-craftsman-gu-xiao-ming-顾小明",
+        "note": "fully handmade zisha and duan ni, Yixing"
+      },
+      {
+        "name": "Fan Xiao Zhi",
+        "url": "https://www.realzisha.com/products/西施-标准款-嵌盖-xi-shi-standard-silhouette-and-spout-with-qian-gai-interface-146-6ml-in-rare-zhu-sha-朱砂-highest-granularity-form-of-zhuni-by-craftsman-fan-xiao-zhi-范小智",
+        "note": "zhu sha / zhuni xi shi, Yixing"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "mingcha.com",
+    "name": "MingCha",
+    "url": "https://www.mingcha.com/collections/yixing-wares",
+    "status": "ok",
+    "country": "Hong Kong",
+    "sellerType": "teashop",
+    "items": [
+      "teapot",
+      "cup",
+      "jar"
+    ],
+    "traditions": [
+      "gongfu"
+    ],
+    "materials": [
+      "yixing"
+    ],
+    "price": 3,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": true,
+    "vintage": false,
+    "description": "Hong Kong tea house and online shop whose Yixing collection lists zisha teapots by named makers, at roughly HK$2,700-4,800 each.",
+    "trust": "good",
+    "ratings": [],
+    "reputation": "Tripadvisor reviewers often call the MingCha tea house the best in Hong Kong; I found no forum feedback on its teaware specifically.",
+    "reputationUrl": "https://www.tripadvisor.com/Attraction_Review-g294217-d2550897-Reviews-MingCha_Tea_House-Hong_Kong.html",
+    "artists": [
+      {
+        "name": "Li Jin Xian",
+        "url": "https://www.mingcha.com/collections/yixing-wares/products/ac2-66066-ba-gua-yu-zhu-li-jin-xian-%E7%B4%AB%E7%A0%82%E8%8C%B6%E5%A3%BA-%E5%85%AB%E5%8D%A6%E7%8E%89%E6%9F%B1%E5%A3%BA-%E6%9D%8E%E9%87%91%E4%BB%99",
+        "note": "zisha teapots, Yixing"
+      },
+      {
+        "name": "Wang Boqiang",
+        "url": "https://www.mingcha.com/collections/yixing-wares/products/ac4-0086-chun-hui-spring-light-%E7%B4%AB%E7%A0%82%E8%8C%B6%E5%A3%BA-%E6%98%A5%E8%BC%9D-%E6%B1%AA%E4%BC%AF%E5%BC%B7",
+        "note": "zisha teapots, Yixing"
+      },
+      {
+        "name": "Zhou Jianhua",
+        "url": "https://www.mingcha.com/collections/yixing-wares/products/ac4-66015-duo-yuan-hand-beld-ball-%E7%B4%AB%E7%A0%82%E8%8C%B6%E5%A3%BA-%E6%8E%87%E5%9C%93-%E5%91%A8%E5%BB%BA%E8%8F%AF",
+        "note": "zisha teapots, Yixing"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "sazentea.com",
+    "name": "Sazen Tea",
+    "url": "https://www.sazentea.com/en/products/c73-tokoname-artisan-teapots",
+    "status": "ok",
+    "country": "Japan",
+    "sellerType": "teashop",
+    "items": [
+      "teapot",
+      "cup",
+      "chawan",
+      "accessories"
+    ],
+    "traditions": [
+      "japanese"
+    ],
+    "materials": [
+      "stoneware",
+      "porcelain"
+    ],
+    "price": 2,
+    "handmade": "mixed",
+    "empty": false,
+    "sellsTea": true,
+    "vintage": false,
+    "description": "Kyoto tea shop with a large English catalogue of kyusu, shiboridashi, hohin, cups and tea bowls, each credited to a named Tokoname, Banko, Bizen or Kyoto potter; ships worldwide by DHL, FedEx, EMS and Japan Post.",
+    "trust": "good",
+    "ratings": [],
+    "reputation": "Listed for teaware (including entry-level pieces) in TeaForum's Japanese teaware vendor recommendation thread.",
+    "reputationUrl": "https://www.teaforum.org/viewtopic.php?t=1334",
+    "artists": [
+      {
+        "name": "Yamada Yūtarō",
+        "url": "https://www.sazentea.com/en/products/p1096-yamada-yutaro-hakudei-mogake-hiramaru-kyusu.html",
+        "note": "mogake kyusu from clay he digs himself, Tokoname, Japanese"
+      },
+      {
+        "name": "Tanikawa Jin",
+        "url": "https://www.sazentea.com/en/products/p1793-jin-udei-shiboridashi.html",
+        "note": "unglazed shiboridashi, Tokoname, Japanese"
+      },
+      {
+        "name": "Yamamoto Taisen",
+        "url": "https://www.sazentea.com/en/products/p382-taisen-shidei-daruma-kyusu.html",
+        "note": "Banko shidei kyusu, Japanese"
+      },
+      {
+        "name": "Maekawa Junzō",
+        "url": "https://www.sazentea.com/en/products/p704-maekawa-junzo-mogake-kyusu.html",
+        "note": "mogake kyusu, Tokoname, Japanese"
+      }
+    ],
+    "image": "images/sazentea-com.jpg",
+    "bookmarks": []
+  },
+  {
+    "key": "tozandosenchaki.com",
+    "name": "Tozando (東山堂)",
+    "url": "https://tozandosenchaki.com/en/",
+    "status": "ok",
+    "country": "Japan",
+    "sellerType": "teashop",
+    "items": [
+      "teapot",
+      "cup",
+      "accessories",
+      "kettle"
+    ],
+    "traditions": [
+      "japanese",
+      "gongfu"
+    ],
+    "materials": [
+      "stoneware",
+      "wood-fired",
+      "porcelain"
+    ],
+    "price": 2,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": true,
+    "vintage": false,
+    "description": "Osaka-prefecture teaware shop specialising in small Japanese teapots and hohin for sencha and for Chinese/Taiwanese tea, by named Bizen, Tokoname, Shigaraki and Kyoto potters; ships to the US, EU, East Asia and Oceania (glazed ware not sent to Canada or Australia).",
+    "trust": "unknown",
+    "ratings": [],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Mori Ichiro",
+        "url": "https://tozandosenchaki.com/en/products/kiln-change-teapot-ma-en",
+        "note": "Bizen kiln-change small teapot, Japanese"
+      },
+      {
+        "name": "Seiji Ito (Jinshu atelier)",
+        "url": "https://tozandosenchaki.com/en/products/red-clay-pentagon-teapot-en",
+        "note": "Tokoname red-clay teapots with seaweed patterns, Japanese"
+      },
+      {
+        "name": "Yamada Tozan III",
+        "url": "https://tozandosenchaki.com/en/products/tokoname-yamada-tozan-seaweed-pattern-teapot-a-en",
+        "note": "Tokoname seaweed-pattern teapot, Japanese"
+      },
+      {
+        "name": "George Nakamura",
+        "url": "https://tozandosenchaki.com/en/products/ash-green-teapot-b-en",
+        "note": "Kyoto ash-glaze teapot, Japanese"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "japanesepottery.com",
+    "name": "Robert Yellin Yakimono Gallery",
+    "url": "https://japanesepottery.com/",
+    "status": "ok",
+    "country": "Japan",
+    "sellerType": "gallery",
+    "items": [
+      "chawan",
+      "cup",
+      "teapot"
+    ],
+    "traditions": [
+      "japanese"
+    ],
+    "materials": [
+      "stoneware",
+      "wood-fired"
+    ],
+    "price": 3,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": false,
+    "vintage": true,
+    "description": "Kyoto gallery of long-time ceramics writer Robert Yellin selling chawan, yunomi and some kyusu by contemporary and historic Japanese masters (Bizen, Shigaraki, Iga, Shino, Raku); online stock updated weekly, prices mostly on request.",
+    "trust": "good",
+    "ratings": [],
+    "reputation": "Profiled by Ceramics Monthly as a long-running gallery supporting living Japanese potters; Yellin wrote on Japanese ceramics for the Japan Times for ten years.",
+    "reputationUrl": "https://ceramicartsnetwork.org/ceramics-monthly/ceramics-monthly-article/supporting-art-and-tradition-the-robert-yellin-yakimono-gallery",
+    "artists": [
+      {
+        "name": "Mihara Ken",
+        "url": "https://japanesepottery.com/gallery-item/mihara-ken-chawan/",
+        "note": "chawan, Japanese"
+      },
+      {
+        "name": "Raku Kichizaemon XV",
+        "url": "https://japanesepottery.com/gallery-item/raku-kichizaemon-xv-jikinyu-xv-black-and-red-raku-chawan/",
+        "note": "Raku chawan, Kyoto, Japanese"
+      },
+      {
+        "name": "Yamamoto Toshu",
+        "url": "https://japanesepottery.com/gallery-item/rare-bizen-tea-set-by-yamamoto-toshu/",
+        "note": "Bizen kyusu and yunomi set, Japanese (historic)"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "artisanaljapan.com",
+    "name": "Artisanal Japan",
+    "url": "https://artisanaljapan.com/",
+    "status": "ok",
+    "country": "Japan",
+    "sellerType": "gallery",
+    "items": [
+      "teapot",
+      "cup",
+      "chawan"
+    ],
+    "traditions": [
+      "japanese"
+    ],
+    "materials": [
+      "stoneware",
+      "wood-fired"
+    ],
+    "price": 3,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Curated shop of handmade Japanese kyusu, yunomi and chawan by named Banko, Bizen and Raku potters, roughly $120 to $900.",
+    "trust": "good",
+    "ratings": [],
+    "reputation": "Listed in TeaForum's Japanese teaware vendor recommendation thread.",
+    "reputationUrl": "https://www.teaforum.org/viewtopic.php?t=1334",
+    "artists": [
+      {
+        "name": "Masaki Tachi",
+        "url": "https://artisanaljapan.com/products/banko-yaki-kyusu-teapot-by-masaki-tachi-280ml",
+        "note": "Banko kyusu, Japanese"
+      },
+      {
+        "name": "Shimizu Suigetsu III",
+        "url": "https://artisanaljapan.com/products/banko-yaki-kyusu-teapot-black-weaver-by-suigetsu-iii-350ml",
+        "note": "Banko kyusu, Japanese"
+      },
+      {
+        "name": "Konishi Toko",
+        "url": "https://artisanaljapan.com/products/japanese-bizen-ware-yunomi-teacups-hand-carved-crab-motif-unglazed-japanese-stoneware-160ml-konishi-toko",
+        "note": "carved Bizen yunomi, Japanese"
+      },
+      {
+        "name": "Rakunyū",
+        "url": "https://artisanaljapan.com/products/raku-yaki-black-raku-chawan-rakunyu-kyoto",
+        "note": "black Raku chawan, Kyoto, Japanese"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "yugen-kyoto.com",
+    "name": "YUGEN",
+    "url": "https://www.yugen-kyoto.com/en-us/collections/kyusu",
+    "status": "blocked",
+    "country": "Japan",
+    "sellerType": "teashop",
+    "items": [
+      "teapot",
+      "cup"
+    ],
+    "traditions": [
+      "japanese"
+    ],
+    "materials": [
+      "stoneware"
+    ],
+    "price": 2,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": true,
+    "vintage": false,
+    "description": "Kyoto Japanese-tea shop selling small Tokoname kyusu and shiboridashi by named potters alongside Uji teas; ships internationally by DHL or EMS.",
+    "trust": "unknown",
+    "ratings": [],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Junzo Maekawa",
+        "url": "https://www.yugen-kyoto.com/en-us/products/maekawa-kyokuhei-kyusu",
+        "note": "flat 120 ml Tokoname kyusu, Japanese"
+      },
+      {
+        "name": "Tokuta Fujita",
+        "url": "https://www.yugen-kyoto.com/en-us/products/kyusu-fujita-haiyu",
+        "note": "ash-glaze flat Tokoname kyusu, Japanese"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "moheitea.com",
+    "name": "Mohei Tea",
+    "url": "https://moheitea.com/collections/unique-kyusus",
+    "status": "blocked",
+    "country": "Japan",
+    "sellerType": "teashop",
+    "items": [
+      "teapot"
+    ],
+    "traditions": [
+      "japanese"
+    ],
+    "materials": [
+      "stoneware"
+    ],
+    "price": 2,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": true,
+    "vintage": false,
+    "description": "Shizuoka tea producer whose numbered one-off kyusu are each credited to a named Tokoname potter, about $80 to $840; ships worldwide.",
+    "trust": "unknown",
+    "ratings": [],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Yokei Mizuno",
+        "url": "https://moheitea.com/products/41-yokei-mizuno-kyusu-280ml",
+        "note": "yohen yakishime kyusu, Tokoname, Japanese"
+      },
+      {
+        "name": "Ayano Hitotsumatsu",
+        "url": "https://moheitea.com/products/39-ayano-hitotsumatsu-kyusu-130ml",
+        "note": "washizome kyusu, Tokoname, Japanese"
+      },
+      {
+        "name": "Tokuta Fujita",
+        "url": "https://moheitea.com/products/34-tokuta-fujita-180ml",
+        "note": "angular kyusu, Tokoname, Japanese"
+      },
+      {
+        "name": "Seiji Ito",
+        "url": "https://moheitea.com/products/22-seiji-ito-kyusu-120ml-copy",
+        "note": "small kyusu, Tokoname, Japanese"
+      }
+    ],
+    "image": "images/moheitea-com.jpg",
+    "bookmarks": []
+  },
+  {
+    "key": "yunomi.life",
+    "name": "Yunomi.life",
+    "url": "https://yunomi.life/collections/shiboridashi-houhin",
+    "status": "blocked",
+    "country": "Japan",
+    "sellerType": "marketplace",
+    "items": [
+      "teapot",
+      "cup",
+      "chawan",
+      "accessories"
+    ],
+    "traditions": [
+      "japanese"
+    ],
+    "materials": [
+      "stoneware",
+      "porcelain"
+    ],
+    "price": 1,
+    "handmade": "mixed",
+    "empty": false,
+    "sellsTea": true,
+    "vintage": false,
+    "description": "Tokyo-based marketplace for small Japanese tea farms and kilns, with kyusu, shiboridashi, hohin and yunomi from named Tokoname and Mino workshops; many items out of stock or made to order.",
+    "trust": "mixed",
+    "ratings": [],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Isobe Ceramics (Isobe Jiro)",
+        "url": "https://yunomi.life/collections/isobe-ceramics",
+        "note": "Tokoname kyusu and 60 ml shiboridashi, Japanese"
+      },
+      {
+        "name": "Yoshinori Isomura (Morimasa Kiln)",
+        "url": "https://yunomi.life/collections/teaware/products/morimasa-kiln-yakijime-tokoname-kyusu-tea-pot-260-ml",
+        "note": "yakijime Tokoname kyusu, Japanese"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "kotopotter.jp",
+    "name": "KOTOPOTTER",
+    "url": "https://www.kotopotter.jp/en-int/collections/gallery",
+    "status": "blocked",
+    "country": "Japan",
+    "sellerType": "gallery",
+    "items": [
+      "chawan",
+      "cup"
+    ],
+    "traditions": [
+      "japanese"
+    ],
+    "materials": [
+      "porcelain",
+      "stoneware"
+    ],
+    "price": 2,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Kyoto online shop, founded in 2024, for Kyo-yaki and Kiyomizu-yaki teacups and matcha bowls by named Kyoto potters, shipped from Japan at a flat ¥1,000.",
+    "trust": "unknown",
+    "ratings": [],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Ichinyo Yamamoto",
+        "url": "https://www.kotopotter.jp/en-int/products/ichinyo_matchabowl_peach",
+        "note": "painted Kyo-yaki matcha bowls, Uji, Japanese"
+      },
+      {
+        "name": "Kanae Fukada",
+        "url": "https://www.kotopotter.jp/en-int/products/kanaefukata_teabouwls_toys",
+        "note": "small painted matcha bowls, Kyoto, Japanese"
+      },
+      {
+        "name": "Koji Takahashi",
+        "url": "https://www.kotopotter.jp/en-int/products/koujitakahashi_matchabowl_spout_brown",
+        "note": "spouted matcha bowl, Kyoto, Japanese"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "densho.art",
+    "name": "Densho",
+    "url": "https://www.densho.art/en/Japanese-Ceramics/",
+    "status": "ok",
+    "country": "Germany",
+    "sellerType": "gallery",
+    "items": [
+      "chawan",
+      "cup"
+    ],
+    "traditions": [
+      "japanese"
+    ],
+    "materials": [
+      "stoneware",
+      "wood-fired"
+    ],
+    "price": 3,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": false,
+    "vintage": true,
+    "description": "German online gallery of Japanese art selling signed, boxed chawan and yunomi by named Kyoto, Bizen and Raku potters, roughly €280 to €410 per bowl.",
+    "trust": "good",
+    "ratings": [
+      {
+        "source": "Trustpilot",
+        "rating": 4.5,
+        "scale": 5,
+        "count": 10,
+        "url": "https://www.trustpilot.com/review/densho.art"
+      }
+    ],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Yoshihisa Inoue",
+        "url": "https://www.densho.art/en/artwork/Chawan-Tea-Bowl-Made-of-Kyoto-Ware-by-Yoshihisa-Inoue/6399",
+        "note": "Kyo-yaki chawan, Japanese"
+      },
+      {
+        "name": "Roseki Akazawa",
+        "url": "https://www.densho.art/en/artwork/Chawan-Made-of-Kyoto-Ware-by-Roseki-Akazawa/6389",
+        "note": "Kyo-yaki chawan, Japanese"
+      }
+    ],
+    "image": "images/densho-art.jpg",
+    "bookmarks": []
+  },
+  {
+    "key": "akirasatake.com",
+    "name": "Akira Satake Ceramics",
+    "url": "https://akira-satake-ceramics.myshopify.com/",
+    "status": "ok",
+    "country": "United States",
+    "sellerType": "artist",
+    "items": [
+      "chawan",
+      "cup",
+      "teapot"
+    ],
+    "traditions": [
+      "japanese"
+    ],
+    "materials": [
+      "stoneware",
+      "wood-fired"
+    ],
+    "price": 3,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Own shop of Japanese-born, Asheville-based potter Akira Satake, selling wood-fired Shino chawan in tomobako (about $850 to $1,200), plus yunomi and teapots.",
+    "trust": "good",
+    "ratings": [],
+    "reputation": "Listed in TeaForum's Japanese teaware vendor recommendation thread.",
+    "reputationUrl": "https://www.teaforum.org/viewtopic.php?t=1334",
+    "artists": [
+      {
+        "name": "Akira Satake",
+        "url": "https://akira-satake-ceramics.myshopify.com/products/chawan-173",
+        "note": "wood-fired Shino chawan, Japanese-born, US-based"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "flowgallery.co.uk",
+    "name": "Flow Gallery",
+    "url": "https://www.flowgallery.co.uk/collections/south-korean",
+    "status": "blocked",
+    "country": "United Kingdom",
+    "sellerType": "gallery",
+    "items": [
+      "teapot",
+      "cup",
+      "chawan"
+    ],
+    "traditions": [
+      "korean"
+    ],
+    "materials": [
+      "stoneware",
+      "porcelain",
+      "wood-fired"
+    ],
+    "price": 3,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": false,
+    "vintage": false,
+    "description": "London applied-arts gallery with a South Korean section selling sabal teabowls, teacups and teapots by named Korean potters, including Nosan Claystudio and Kwak Kyung-Tae.",
+    "trust": "good",
+    "ratings": [
+      {
+        "source": "Zaubee",
+        "rating": 4.1,
+        "scale": 5,
+        "count": 30,
+        "url": "https://zaubee.com/biz/flow-gallery-26rayj05"
+      }
+    ],
+    "reputation": "Long-running Notting Hill craft gallery. Held a 2024 exhibition of Korean teaware by Seong-Il Hong and Hye-Jin Lee with tea tastings.",
+    "reputationUrl": "https://www.flowgallery.co.uk/blogs/exhibitions/tales-of-boseong-2024",
+    "artists": [
+      {
+        "name": "Kwak Kyung-Tae",
+        "url": "https://www.flowgallery.co.uk/collections/kwak-kyung-tae",
+        "note": "onggi/buncheong-rooted sabal teabowls and wood-fired teacups, Korean"
+      },
+      {
+        "name": "Nosan Claystudio (Seong-Il Hong & Hye-Jin Lee)",
+        "url": "https://www.flowgallery.co.uk/pages/nosan-clay-studio",
+        "note": "terra-sigillata teapots, porcelain teacups, Boseong, Korean"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "pekoeandimp.com",
+    "name": "Pekoe & Imp",
+    "url": "https://www.pekoeandimp.com/category/all-products",
+    "status": "ok",
+    "country": "Singapore",
+    "sellerType": "teashop",
+    "items": [
+      "teapot",
+      "cup",
+      "pitcher",
+      "gaiwan",
+      "tray"
+    ],
+    "traditions": [
+      "korean",
+      "gongfu",
+      "japanese"
+    ],
+    "materials": [
+      "porcelain",
+      "stoneware",
+      "wood-fired",
+      "celadon"
+    ],
+    "price": 2,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": true,
+    "vintage": false,
+    "description": "Singapore tea shop selling small kyusu, shiboridashi, gaiwans and cups by named Korean, Japanese, Taiwanese and Singaporean potters; much of the Korean stock is sold out.",
+    "trust": "good",
+    "ratings": [],
+    "reputation": "Steepster reviews of its teas are mixed to positive, and its workshops are well reviewed. The owner visits and writes about the Korean potters directly.",
+    "reputationUrl": "https://steepster.com/companies/pekoe-and-imp",
+    "artists": [
+      {
+        "name": "Hong Seongil",
+        "url": "https://www.pekoeandimp.com/product-page/white-industrial-kyusu-by-hong-seongil",
+        "note": "kyusu, shiboridashi, porcelain cups, Boseong, Korean"
+      },
+      {
+        "name": "Lee Hye Jin",
+        "url": "https://www.pekoeandimp.com/store/c30/Lee_Hye_Jin_(Boesong,_South_Korea).html",
+        "note": "thin oak-ash-glazed porcelain teacups, Boseong, Korean"
+      },
+      {
+        "name": "Park Yeon Tae",
+        "url": "https://www.pekoeandimp.com/store/p351/Buncheong_Woodkiln_Fired_teapot.html",
+        "note": "wood-fired buncheong teapots and kyusu, Mungyeong, Korean"
+      },
+      {
+        "name": "Yukiko Saito",
+        "url": "https://www.pekoeandimp.com/product-page/natural-mountain-clay-gaiwan-by-yukiko-saito",
+        "note": "porcelain and Echizen-clay gaiwans, Tokyo, Japanese"
+      },
+      {
+        "name": "Yang Hui Ting",
+        "url": "https://www.pekoeandimp.com/product-page/ocean-blue-gaiwan-by-yang-hui-ting",
+        "note": "glazed gaiwans with trays, Taiwanese"
+      },
+      {
+        "name": "Kim Whye Kee",
+        "url": "https://www.pekoeandimp.com/product-page/celadon-katakuchi-1-by-kim-whye-kee",
+        "note": "celadon katakuchi, Singapore-clay gaiwans, Singaporean"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "teerausch.de",
+    "name": "TEERAUSCH",
+    "url": "https://teerausch.de/produkt-kategorie/teegeschirr/",
+    "status": "ok",
+    "country": "Germany",
+    "sellerType": "teashop",
+    "items": [
+      "teapot",
+      "cup",
+      "chawan",
+      "accessories"
+    ],
+    "traditions": [
+      "gongfu",
+      "japanese"
+    ],
+    "materials": [
+      "stoneware",
+      "wood-fired"
+    ],
+    "price": 2,
+    "handmade": "mixed",
+    "empty": false,
+    "sellsTea": true,
+    "vintage": false,
+    "description": "Dresden tea shop whose teaware section stocks wood-fired Czech tea bowls, shiboridashi and matcha bowls by named potters alongside other tea accessories.",
+    "trust": "good",
+    "ratings": [
+      {
+        "source": "Tripadvisor",
+        "rating": 4.9,
+        "scale": 5,
+        "count": 8,
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g187399-d4942767-Reviews-Teerausch-Dresden_Saxony.html"
+      }
+    ],
+    "reputation": "Local review sites praise the staff's advice and product quality; one site notes good online shipping.",
+    "reputationUrl": "https://www.tripadvisor.com/Restaurant_Review-g187399-d4942767-Reviews-Teerausch-Dresden_Saxony.html",
+    "artists": [
+      {
+        "name": "Miroslav Zimmermann",
+        "url": "https://teerausch.de/produkt/teegeschirr/traditionelle-teekanne/shiboridashi-miroslav-zimmermann-farnwald/",
+        "note": "wood-fired shiboridashi, Czech"
+      },
+      {
+        "name": "Ales Dancak",
+        "url": "https://teerausch.de/produkt/teegeschirr/teeschalen/teeschale-ales-dancak-granitmoos/",
+        "note": "wood-fired tea bowls and matcha bowls, Czech"
+      },
+      {
+        "name": "Jaroslav Marek",
+        "url": "https://teerausch.de/produkt/teegeschirr/teeschalen/teeschale-jaroslav-marek-kastanienschale/",
+        "note": "anagama-fired tea bowls, Czech"
+      },
+      {
+        "name": "Jiri Duchek",
+        "url": "https://teerausch.de/produkt/teegeschirr/matchazubehoer/matchaschale-jiri-duchek-lavafeld/",
+        "note": "wood-fired matcha bowls, Czech"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "teewald.com",
+    "name": "Teewald",
+    "url": "https://teewald.com/collections/gongfu-teekannchen",
+    "status": "blocked",
+    "country": "Germany",
+    "sellerType": "teashop",
+    "items": [
+      "teapot",
+      "gaiwan",
+      "cup",
+      "pitcher",
+      "accessories"
+    ],
+    "traditions": [
+      "gongfu",
+      "japanese"
+    ],
+    "materials": [
+      "stoneware",
+      "porcelain",
+      "wood-fired"
+    ],
+    "price": 2,
+    "handmade": "mixed",
+    "empty": false,
+    "sellsTea": true,
+    "vintage": false,
+    "description": "German online tea shop with a gongfu teapot collection that includes wood-fired teapots and shiboridashi by named Czech potters.",
+    "trust": "good",
+    "ratings": [
+      {
+        "source": "Judge.me",
+        "rating": 4.8,
+        "scale": 5,
+        "count": 963,
+        "url": "https://judge.me/reviews/stores/teewald.de"
+      }
+    ],
+    "reputation": "Judge.me reviewers praise the tea quality, helpful descriptions, fast delivery and the owner's knowledge.",
+    "reputationUrl": "https://judge.me/reviews/stores/teewald.de",
+    "artists": [
+      {
+        "name": "Ales Dancak",
+        "url": "https://teewald.com/products/holzofen-gebranntes-gongfu-teekannchen-von-ales-dancak-170-ml",
+        "note": "wood-fired gongfu teapots, Czech"
+      },
+      {
+        "name": "Jiri Lang",
+        "url": "https://teewald.com/products/shiboridashi-set-jiri-lang-grau-grun-90ml",
+        "note": "wood-fired shiboridashi and small teapots, Czech"
+      },
+      {
+        "name": "Jiri Duchek",
+        "url": "https://teewald.com/products/holzbrand-gongfu-teekannchen-von-jiri-duchek-90-185-ml",
+        "note": "unglazed wood-fired gongfu teapots, Czech"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "janpavekpottery.com",
+    "name": "Jan Pávek pottery",
+    "url": "https://www.janpavekpottery.com/",
+    "status": "ok",
+    "country": "Czechia",
+    "sellerType": "artist",
+    "items": [
+      "teapot",
+      "cup",
+      "accessories"
+    ],
+    "traditions": [
+      "gongfu",
+      "japanese"
+    ],
+    "materials": [
+      "stoneware",
+      "wood-fired"
+    ],
+    "price": 3,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Czech potter's gallery of available anagama-fired gongfu teapots, kyusu, waste-water bowls and cups, with each piece's capacity and pour time; buyers order through the contact page.",
+    "trust": "good",
+    "ratings": [],
+    "reputation": "TeaForum members praise his precise lid fit and pour; his teapot batches on Klasek Tea reportedly sold out within days.",
+    "reputationUrl": "https://www.teaforum.org/viewtopic.php?t=1389",
+    "artists": [
+      {
+        "name": "Jan Pávek",
+        "url": "https://www.janpavekpottery.com/teapot-09.html",
+        "note": "anagama wood-fired gongfu teapots and kyusu, Czech"
+      }
+    ],
+    "image": "images/janpavekpottery-com.jpg",
+    "bookmarks": []
+  },
+  {
+    "key": "rami-tea.com",
+    "name": "rami tea",
+    "url": "https://rami-tea.com/collections/ceramics",
+    "status": "blocked",
+    "country": "Austria",
+    "sellerType": "teashop",
+    "items": [
+      "teapot",
+      "cup",
+      "accessories"
+    ],
+    "traditions": [
+      "gongfu",
+      "japanese"
+    ],
+    "materials": [
+      "porcelain",
+      "stoneware",
+      "wood-fired"
+    ],
+    "price": 2,
+    "handmade": "mixed",
+    "empty": false,
+    "sellsTea": true,
+    "vintage": false,
+    "description": "Vienna tea house that grew out of a ceramics studio, selling small teapots, shiboridashi and cups by named European ceramicists plus some Japanese kyusu.",
+    "trust": "unknown",
+    "ratings": [],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Andrzej Bero",
+        "url": "https://rami-tea.com/products/shiboridashi-by-andrzej-bero-9",
+        "note": "small teapots, shiboridashi and porcelain cups, Polish"
+      },
+      {
+        "name": "Kira Nikulsone",
+        "url": "https://rami-tea.com/products/colourful-porcelain-teacup",
+        "note": "hand-built coloured porcelain teacups, Estonia"
+      },
+      {
+        "name": "CH Studio (Christian Hoffelner)",
+        "url": "https://rami-tea.com/products/small-tea-cup-2",
+        "note": "wood-fired stoneware cups, Vienna"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "galerie-kirbach.de",
+    "name": "Galerie Kirbach (Kunsthandel André Kirbach)",
+    "url": "https://galerie-kirbach.de/timeless-works/",
+    "status": "ok",
+    "country": "Germany",
+    "sellerType": "gallery",
+    "items": [
+      "chawan",
+      "cup"
+    ],
+    "traditions": [
+      "japanese"
+    ],
+    "materials": [
+      "stoneware",
+      "wood-fired"
+    ],
+    "price": 3,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": false,
+    "vintage": true,
+    "description": "German dealer in Japanese and European tea bowls and guinomi, both antique and by contemporary named potters; sales are by email inquiry, with some listings priced around €1,600-3,400.",
+    "trust": "unknown",
+    "ratings": [],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Jan Kollwitz",
+        "url": "https://galerie-kirbach.de/project/jan-kollwitz-teeschale-chawan/",
+        "note": "anagama wood-fired chawan, German (Echizen-trained)"
+      },
+      {
+        "name": "Isezaki Jun",
+        "url": "https://galerie-kirbach.de/project/isezaki-jun-bizen-chawan-2/",
+        "note": "Bizen chawan, Japanese Living National Treasure"
+      },
+      {
+        "name": "Barbara Kahlen",
+        "url": "https://galerie-kirbach.de/project/barbara-kahlen-teeschale-shino-chawan/",
+        "note": "Shino chawan, German (Berlin)"
+      }
+    ],
+    "image": "images/galerie-kirbach-de.jpg",
+    "bookmarks": []
+  },
+  {
+    "key": "toolongstudio.com",
+    "name": "Too Long Studio",
+    "url": "https://www.toolongstudio.com/",
+    "status": "ok",
+    "country": "Australia",
+    "sellerType": "teashop",
+    "items": [
+      "teapot",
+      "gaiwan",
+      "cup",
+      "accessories"
+    ],
+    "traditions": [
+      "gongfu",
+      "japanese"
+    ],
+    "materials": [
+      "porcelain",
+      "stoneware"
+    ],
+    "price": 3,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": true,
+    "vintage": false,
+    "description": "Melbourne studio selling single-origin Taiwanese oolong alongside artist-made teapots, gaiwans and cups by Chinese and Japanese ceramicists, organised by artist; ships within Australia only.",
+    "trust": "unknown",
+    "ratings": [],
+    "reputation": "Small, newer studio that held a Melbourne exhibition of 100+ handmade teaware pieces in December 2025; no independent community reviews found.",
+    "reputationUrl": "https://events.humanitix.com/how-do-you-drink-your-tea",
+    "artists": [
+      {
+        "name": "Ma Junjie",
+        "url": "https://www.toolongstudio.com/collections/ma-junjie/products/ma-teap-whi-01",
+        "note": "white and black porcelain teapots, gaiwans, cups, Chinese"
+      },
+      {
+        "name": "Katsue Ibata",
+        "url": "https://www.toolongstudio.com/collections/katsue-ibata/products/iba-teap-pnk-02",
+        "note": "sculptural teapots and small cups, Japanese"
+      },
+      {
+        "name": "Ricca Okano",
+        "url": "https://www.toolongstudio.com/collections/ricca-okano/products/ric-cup-blu",
+        "note": "small blue tea cups, Japanese"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "cultivatetea.com",
+    "name": "Cultivate Tea",
+    "url": "https://cultivatetea.com/",
+    "status": "ok",
+    "country": "Canada",
+    "sellerType": "teashop",
+    "items": [
+      "gaiwan",
+      "cup",
+      "pitcher",
+      "chawan"
+    ],
+    "traditions": [
+      "gongfu",
+      "japanese"
+    ],
+    "materials": [
+      "porcelain",
+      "stoneware",
+      "wood-fired",
+      "celadon"
+    ],
+    "price": 3,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": true,
+    "vintage": true,
+    "description": "Vancouver rare-tea shop and tasting room selling commissioned Jingdezhen gaiwans and pitchers plus wood-, soda- and gas-fired cups and chawan by named potters, with some vintage Japanese chawan.",
+    "trust": "good",
+    "ratings": [],
+    "reputation": "Visitor reviews praise the teas and a knowledgeable owner and call it a great place to buy teaware; a few find it pretentious.",
+    "reputationUrl": "https://www.postcard.inc/places/cultivate-tea-vancouver-rZlAPdqVzqH",
+    "artists": [
+      {
+        "name": "Wang Xinghua",
+        "url": "https://cultivatetea.com/products/gaiwan-no-6",
+        "note": "hand-thrown reduction-fired gaiwans with own glazes, Jingdezhen, Chinese"
+      },
+      {
+        "name": "Danny Kostyshin",
+        "url": "https://cultivatetea.com/products/no-19",
+        "note": "wood- and soda-fired cups and chawan, Vancouver, Canadian"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "redblossomtea.com",
+    "name": "Red Blossom Tea Company",
+    "url": "https://redblossomtea.com/pages/celadon",
+    "status": "ok",
+    "country": "United States",
+    "sellerType": "teashop",
+    "items": [
+      "teapot",
+      "gaiwan",
+      "cup",
+      "chawan"
+    ],
+    "traditions": [
+      "gongfu"
+    ],
+    "materials": [
+      "celadon",
+      "porcelain",
+      "yixing"
+    ],
+    "price": 3,
+    "handmade": "mixed",
+    "empty": false,
+    "sellsTea": true,
+    "vintage": false,
+    "description": "Family-run San Francisco Chinatown tea merchant whose teaware line centres on Ru- and Longquan-style celadon gaiwans, shiboridashi, cups and bowls by Taiwanese ceramicists Xu De Jia and his son.",
+    "trust": "good",
+    "ratings": [],
+    "reputation": "Long-established SF tea house covered by Time Out; a TeaChat thread discusses its own gaiwans, and Steepster has many reviews of its teas.",
+    "reputationUrl": "https://www.teachat.com/viewtopic.php?t=17381",
+    "artists": [
+      {
+        "name": "Xu De Jia",
+        "url": "https://redblossomtea.com/products/ru-kiln-gaiwan-series-1",
+        "note": "Ru-kiln-style celadon gaiwans, shiboridashi, cups, Taiwanese"
+      },
+      {
+        "name": "Xu Chun Tian",
+        "url": "https://redblossomtea.com/products/longquan-tea-bowl-s2-2024",
+        "note": "Longquan-style celadon tea bowls, Taiwanese"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "thesteepingroom.com",
+    "name": "The Steeping Room",
+    "url": "https://www.thesteepingroom.com/collections/gong-fu-teaware",
+    "status": "blocked",
+    "country": "United States",
+    "sellerType": "teashop",
+    "items": [
+      "teapot",
+      "gaiwan",
+      "cup"
+    ],
+    "traditions": [
+      "gongfu"
+    ],
+    "materials": [
+      "stoneware",
+      "wood-fired"
+    ],
+    "price": 2,
+    "handmade": "mixed",
+    "empty": false,
+    "sellsTea": true,
+    "vintage": false,
+    "description": "Austin, Texas tea company whose online gong fu section sells one-of-a-kind cups, gaiwans and small wood-fired teapots by US potters plus handmade Huaning (Yunnan) cups.",
+    "trust": "unknown",
+    "ratings": [],
+    "reputation": "Its Austin tea room got positive Tripadvisor and Steepster reviews but appears to be closed; the online shop is still selling.",
+    "reputationUrl": "https://www.tripadvisor.com/Restaurant_Review-g30196-d2335582-Reviews-The_Steeping_Room-Austin_Texas.html",
+    "artists": [
+      {
+        "name": "Melanie Smith (Fire Lit Clay)",
+        "url": "https://www.thesteepingroom.com/products/wood-fired-teapot-n-fire-lit-clay",
+        "note": "wood-fired ash-glazed gong fu teapots ~70-100 ml, Portland, American"
+      },
+      {
+        "name": "Mark Mohler (Sanguine Teapots)",
+        "url": "https://www.thesteepingroom.com/products/mark-mohler-handmade-gaiwan-1-85-ml",
+        "note": "wheel-thrown gaiwans and gong fu cups, buncheong-inspired, American"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "camellia-sinensis.com",
+    "name": "Camellia Sinensis",
+    "url": "https://camellia-sinensis.com/en/cups-and-accessories/cups",
+    "status": "blocked",
+    "country": "Canada",
+    "sellerType": "teashop",
+    "items": [
+      "teapot",
+      "gaiwan",
+      "cup",
+      "jar",
+      "accessories"
+    ],
+    "traditions": [
+      "gongfu",
+      "japanese"
+    ],
+    "materials": [
+      "stoneware",
+      "porcelain"
+    ],
+    "price": 2,
+    "handmade": "mixed",
+    "empty": false,
+    "sellsTea": true,
+    "vintage": false,
+    "description": "Montreal tea house and retailer selling Lin's Ceramics (Taiwan) purion teapots, gaiwans and cups plus a Quebec Ceramist Collection of handmade cups and bowls, alongside its own house teaware.",
+    "trust": "good",
+    "ratings": [],
+    "reputation": "Highly regarded Montreal tea house; Tripadvisor and Steepster reviewers praise the tea selection and knowledgeable staff.",
+    "reputationUrl": "https://steepster.com/places/2243-camellia-sinensis-tea-room-montreal-qc?visit=807",
+    "artists": [
+      {
+        "name": "Lin's Ceramics (Lin Jianhong)",
+        "url": "https://camellia-sinensis.com/en/purion-gaiwan-from-lins-ceramics-memory/1992",
+        "note": "purion clay-mineral gaiwans, teapots, cups, Taiwanese"
+      },
+      {
+        "name": "Makiko Nakamura Hicher",
+        "url": "https://camellia-sinensis.com/en/cup-from-makiko-jade/10536",
+        "note": "one-of-a-kind glazed tea cups, Quebec (Japanese-born)"
+      },
+      {
+        "name": "Zhang Zhen Chun",
+        "url": "https://camellia-sinensis.com/en/teapot-from-ms-zhang-wave/2134",
+        "note": "teapots, Taiwanese"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "qipottery.com",
+    "name": "Qi Pottery (Kim Whye Kee)",
+    "url": "https://qipottery.com/shop/",
+    "status": "ok",
+    "country": "Singapore",
+    "sellerType": "artist",
+    "items": [
+      "teapot",
+      "gaiwan",
+      "chawan"
+    ],
+    "traditions": [
+      "gongfu",
+      "japanese"
+    ],
+    "materials": [
+      "stoneware",
+      "celadon"
+    ],
+    "price": 3,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Singapore studio of ceramicist Kim Whye Kee selling small-batch hand-thrown gaiwans, medicinal-style side-handle teapots in Singapore clay, and raku chawan.",
+    "trust": "good",
+    "ratings": [],
+    "reputation": "Well-known Singapore potter covered by press and tea blogs and carried by Unearthed and Pekoe & Imp; a travelling-teapot blogger bought and praised his kyusu.",
+    "reputationUrl": "http://teapotnews.blogspot.com/2017/11/qi-pottery.html",
+    "artists": [
+      {
+        "name": "Kim Whye Kee",
+        "url": "https://qipottery.com/products/gaiwan-sg-clay-series/",
+        "note": "Singapore-clay gaiwans, medicinal teapots, raku chawan, Singaporean"
+      }
+    ],
+    "image": "images/qipottery-com.jpg",
+    "bookmarks": []
+  },
+  {
+    "key": "meimeitea.com",
+    "name": "MeiMei Fine Teas",
+    "url": "https://meimeitea.com/collections/fine-artisan-teaware",
+    "status": "blocked",
+    "country": "United States",
+    "sellerType": "teashop",
+    "items": [
+      "teapot",
+      "gaiwan",
+      "cup"
+    ],
+    "traditions": [
+      "gongfu"
+    ],
+    "materials": [
+      "porcelain",
+      "yixing",
+      "jianshui",
+      "wood-fired"
+    ],
+    "price": 2,
+    "handmade": "mixed",
+    "empty": false,
+    "sellsTea": true,
+    "vintage": false,
+    "description": "Virginia-based Chinese tea seller with artisan Jianshui, Yixing and Jingdezhen teapots, gaiwans and cups credited to named makers.",
+    "trust": "unknown",
+    "ratings": [],
+    "reputation": "Tea bloggers have reviewed its teas positively; no forum discussion of its teaware found.",
+    "reputationUrl": "https://www.teaformeplease.com/mei-mei-fine-teas-bing-dao-dragon-balls/",
+    "artists": [
+      {
+        "name": "Tian Jing",
+        "url": "https://meimeitea.com/products/artisan-jianshui-clay-wood-fired-teapot-by-tian-jing-gongfu-tea",
+        "note": "wood-fired Jianshui purple clay teapots, Chinese"
+      },
+      {
+        "name": "Lang Gui",
+        "url": "https://www.meimeitea.com/products/jianshui-purple-clay-teapot-side-handle-wood-fired",
+        "note": "wood-fired Jianshui side-handle teapots, Chinese"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "leavesofcha.com",
+    "name": "Leaves of Cha",
+    "url": "https://www.leavesofcha.com/collections/handmade-teaware",
+    "status": "blocked",
+    "country": "United States",
+    "sellerType": "teashop",
+    "items": [
+      "teapot",
+      "cup"
+    ],
+    "traditions": [
+      "gongfu"
+    ],
+    "materials": [
+      "stoneware",
+      "wood-fired"
+    ],
+    "price": 2,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": true,
+    "vintage": false,
+    "description": "Small Southern California tea seller with a handmade-teaware section of cups and tea sets by local ceramic artists.",
+    "trust": "unknown",
+    "ratings": [],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Heidi Kreitchet",
+        "url": "https://www.leavesofcha.com/products/heidi-kreitchet-handmade-tea-cup-hktc9",
+        "note": "mostly wood-fired tea cups, Pomona CA, American"
+      },
+      {
+        "name": "Kim Hau",
+        "url": "https://www.leavesofcha.com/products/kim-hau-handmade-teaset-ts2",
+        "note": "small teapot sets and cups with local sand, Los Angeles, American (back-ordered)"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "etsy.com/CeramicArtGD",
+    "name": "CeramicArtGD (Gennady Dvorkin)",
+    "url": "https://www.etsy.com/shop/CeramicArtGD",
+    "status": "blocked",
+    "country": "Israel",
+    "sellerType": "artist",
+    "items": [
+      "chawan",
+      "cup"
+    ],
+    "traditions": [
+      "japanese"
+    ],
+    "materials": [
+      "stoneware",
+      "wood-fired"
+    ],
+    "price": 2,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Etsy shop of Jaffa ceramicist Gennady Dvorkin, a wood-fire and raku potter, selling handmade wood-fired and raku chawan and tea bowls; his studio site also shows teapots, sold by inquiry only.",
+    "trust": "unknown",
+    "ratings": [
+      {
+        "source": "Etsy",
+        "rating": 4.8,
+        "scale": 5,
+        "count": 6,
+        "url": "https://www.etsy.com/listing/1223775584/handmade-chawan-japanese-style-bowl-for"
+      }
+    ],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Gennady Dvorkin",
+        "url": "https://www.etsy.com/listing/1223775584/handmade-chawan-japanese-style-bowl-for",
+        "note": "wood-fired and raku chawan, Japanese-influenced, Israeli"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "chenlinceramics.com",
+    "name": "Chenlin Ceramics (臻麟陶藝, Qiu Zheng-lin 邱正霖)",
+    "url": "https://chenlinceramics.com/",
+    "status": "ok",
+    "country": "Taiwan",
+    "sellerType": "artist",
+    "items": [
+      "teapot",
+      "pitcher",
+      "cup",
+      "chawan",
+      "jar",
+      "tray",
+      "accessories"
+    ],
+    "traditions": [
+      "gongfu"
+    ],
+    "materials": [
+      "stoneware",
+      "wood-fired"
+    ],
+    "price": 2,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Yingge studio of potter Qiu Zheng-lin selling his own wood-fired teapots with hand-carved handles, plus pitchers, cups, tea bowls and trays; also sells on Pinkoi.",
+    "trust": "unknown",
+    "ratings": [
+      {
+        "source": "Pinkoi",
+        "rating": 5,
+        "scale": 5,
+        "count": 52,
+        "url": "https://www.pinkoi.com/store/chenlin1007"
+      }
+    ],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Qiu Zheng-lin (邱正霖)",
+        "url": "https://chenlinceramics.com/product/%E8%8C%B6%E5%A3%BA/",
+        "note": "wood-fired front-handle teapots, signed 邱正霖 臻麟, Yingge"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "pinkoi.com/seapottery",
+    "name": "Sea Pottery (Yong-pei 泳沛)",
+    "url": "https://www.pinkoi.com/store/seapottery",
+    "status": "ok",
+    "country": "Taiwan",
+    "sellerType": "artist",
+    "items": [
+      "teapot",
+      "cup",
+      "pitcher",
+      "chawan",
+      "jar"
+    ],
+    "traditions": [
+      "gongfu"
+    ],
+    "materials": [
+      "stoneware",
+      "wood-fired"
+    ],
+    "price": 2,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Pinkoi shop of potter Yong-pei selling small hand-made wood-fired teapots (shipiao, seven-day firings) plus cups, pitchers and tea jars; most pieces are one-offs.",
+    "trust": "unknown",
+    "ratings": [
+      {
+        "source": "Pinkoi",
+        "rating": 4.9,
+        "scale": 5,
+        "count": 10,
+        "url": "https://www.pinkoi.com/store/seapottery"
+      }
+    ],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Yong-pei (泳沛)",
+        "url": "https://cn.pinkoi.com/product/FdvLbVUM",
+        "note": "150 ml seven-day wood-fired shipiao teapot, Taiwan"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "taocheer.com",
+    "name": "Taocheer Studio (陶喜工作室, Lin Ying-ju 林映汝)",
+    "url": "https://www.taocheer.com/shop",
+    "status": "ok",
+    "country": "Taiwan",
+    "sellerType": "artist",
+    "items": [
+      "teapot",
+      "cup",
+      "pitcher",
+      "jar",
+      "chawan"
+    ],
+    "traditions": [
+      "gongfu"
+    ],
+    "materials": [
+      "stoneware",
+      "wood-fired"
+    ],
+    "price": 3,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Yingge studio site of potter Lin Ying-ju selling hand-made wood-fired teapots, small tea caddies and leaf-tenmoku tea cups and bowls; the 2015 Golden Teapot Award winner.",
+    "trust": "unknown",
+    "ratings": [],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Lin Ying-ju (林映汝)",
+        "url": "https://www.taocheer.com/product-page/%E8%B5%A4%E9%8A%85%E8%99%8E%E6%96%91-%E6%89%8B%E5%B7%A5%E6%9F%B4%E7%87%92%E5%A3%BA-%E5%9C%93%E7%AD%92%E7%9B%B4%E5%A3%BA-%E6%A1%B6%E5%A3%BA-160cc",
+        "note": "160 cc wood-fired teapot; also known for leaf-tenmoku (木葉天目) cups, Yingge"
+      }
+    ],
+    "image": "images/taocheer-com.jpg",
+    "bookmarks": []
+  },
+  {
+    "key": "pinkoi.com/taoruei-ceramics",
+    "name": "Tao Ruei (陶蕊陶藝)",
+    "url": "https://www.pinkoi.com/store/taoruei-ceramics",
+    "status": "ok",
+    "country": "Taiwan",
+    "sellerType": "artist",
+    "items": [
+      "teapot",
+      "pitcher",
+      "cup"
+    ],
+    "traditions": [
+      "gongfu"
+    ],
+    "materials": [
+      "stoneware",
+      "wood-fired"
+    ],
+    "price": 2,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Pinkoi shop of a small studio started in 2018 by Nanhua University design graduates, selling wood-fired Shino-glaze and marbled-clay teapots, pitchers and cups made from the maker's own clay blend.",
+    "trust": "unknown",
+    "ratings": [
+      {
+        "source": "Pinkoi",
+        "rating": 5,
+        "scale": 5,
+        "count": 57,
+        "url": "https://www.pinkoi.com/store/taoruei-ceramics"
+      }
+    ],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Tao Ruei (陶蕊)",
+        "url": "https://hk.pinkoi.com/product/gYy2JmHn",
+        "note": "wood-fired marbled-clay pitcher, Golden Teapot Award selections 2018/2020/2024, Taiwan"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "pinkoi.com/wahu",
+    "name": "Feng Tea N Pottery (丰茶陶)",
+    "url": "https://www.pinkoi.com/store/wahu",
+    "status": "ok",
+    "country": "Taiwan",
+    "sellerType": "artist",
+    "items": [
+      "teapot",
+      "pitcher",
+      "cup",
+      "jar",
+      "chawan"
+    ],
+    "traditions": [
+      "gongfu"
+    ],
+    "materials": [
+      "stoneware",
+      "wood-fired"
+    ],
+    "price": 3,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Pinkoi shop of a Yingge potters' studio founded in 2008 (several potters), selling wood-kiln teapots, pitchers, cups and large tea jars; also has its own site at fengteanpottery.com.",
+    "trust": "unknown",
+    "ratings": [
+      {
+        "source": "Pinkoi",
+        "rating": 5,
+        "scale": 5,
+        "count": 14,
+        "url": "https://www.pinkoi.com/store/wahu"
+      }
+    ],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Tsai Chun-wei (蔡俊偉)",
+        "url": "https://www.pinkoi.com/product/tdQ5ChGv",
+        "note": "wheel-thrown wood-fired tea jars (this one sold out), Yingge"
+      },
+      {
+        "name": "Pan Yu-feng (潘譽丰)",
+        "url": "https://www.fengteanpottery.com/",
+        "note": "studio founder; Yao Breath mini chawan and cups, Yingge"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "keramikasofieeshop.cz",
+    "name": "Keramika Sofie (Soňa Vaňková)",
+    "url": "https://www.keramikasofieeshop.cz/cajova/",
+    "status": "ok",
+    "country": "Czechia",
+    "sellerType": "artist",
+    "items": [
+      "teapot",
+      "cup",
+      "jar"
+    ],
+    "traditions": [
+      "japanese",
+      "gongfu"
+    ],
+    "materials": [
+      "stoneware",
+      "porcelain",
+      "wood-fired"
+    ],
+    "price": 1,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Shoptet e-shop of potter Soňa Vaňková (Mělnice, Domažlice district) with a tea section of anagama-fired shiboridashi, a 110 ml kyusu, small tea bowls (90–250 ml) and porcelain cup pairs; most pieces are fired for 145 hours at about 1350 °C, and the rest of the shop is mugs and tableware.",
+    "trust": "unknown",
+    "ratings": [],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Soňa Vaňková",
+        "url": "https://www.keramikasofieeshop.cz/shiboridashi-s-miskou/",
+        "note": "anagama-fired 120 ml shiboridashi with matching cup, in stock at 1,500 Kč, Czech"
+      }
+    ],
+    "image": "images/keramikasofieeshop-cz.jpg",
+    "bookmarks": []
+  },
+  {
+    "key": "etsy.com/MalvaCeramicArt",
+    "name": "MalvaCeramicArt (Daria Miroshnychenko)",
+    "url": "https://www.etsy.com/shop/MalvaCeramicArt",
+    "status": "blocked",
+    "country": "Czechia",
+    "sellerType": "artist",
+    "items": [
+      "teapot",
+      "cup"
+    ],
+    "traditions": [
+      "japanese",
+      "gongfu"
+    ],
+    "materials": [
+      "stoneware",
+      "wood-fired"
+    ],
+    "price": 2,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Etsy shop of Prague-based potter Daria Miroshnychenko selling small wood-fired wild-clay teapots (125–190 ml, including a side-handle kyusu) fired to about 1300 °C, alongside espresso cups, bowls, fermentation jars and shaving scuttles.",
+    "trust": "unknown",
+    "ratings": [],
+    "reputation": "Etsy Star Seller; search snippets show about 4.9–5.0 stars from roughly 37–50 reviews, with buyers praising the quality (live page not reachable).",
+    "reputationUrl": "https://www.etsy.com/shop/MalvaCeramicArt#reviews",
+    "artists": [
+      {
+        "name": "Daria Miroshnychenko",
+        "url": "https://www.etsy.com/listing/1869581377/woodfired-wild-clay-teapot-small",
+        "note": "wood-fired wild-clay 170 ml teapot; also a 190 ml kyusu, Prague"
+      }
+    ],
+    "bookmarks": []
+  },
+  {
+    "key": "fler.cz/monogramista-hf",
+    "name": "Monogramista HF (František Hynšt)",
+    "url": "https://www.fler.cz/shop/monogramista-hf?ucat=154278",
+    "status": "blocked",
+    "country": "Czechia",
+    "sellerType": "artist",
+    "items": [
+      "teapot",
+      "chawan"
+    ],
+    "traditions": [
+      "japanese",
+      "gongfu"
+    ],
+    "materials": [
+      "stoneware",
+      "porcelain",
+      "wood-fired"
+    ],
+    "price": 1,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Fler.cz shop of Český Krumlov potter František Hynšt, whose 'Čajová keramika' category has anagama-fired hohin (150 ml), a 155 ml kyusu, a 90 ml unglazed shiboridashi and chawan; most of his other work is wood-fired replicas of medieval pottery.",
+    "trust": "good",
+    "ratings": [],
+    "reputation": "Fler seller since 2011 with 100% positive ratings and about 284 items sold, per search snippets; no tea-community mentions found.",
+    "reputationUrl": "https://www.fler.cz/shop/monogramista-hf",
+    "artists": [
+      {
+        "name": "František Hynšt",
+        "url": "https://www.fler.cz/zbozi/hohin-anagama-12307802",
+        "note": "anagama-fired 150 ml hohin (57-hour firing, 1350 °C), Czech"
+      }
+    ],
     "bookmarks": []
   }
 ];

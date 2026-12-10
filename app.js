@@ -6,7 +6,7 @@ const PRICE_SIGNS = { 1: "$", 2: "$$", 3: "$$$" };
 const COUNTRY_CODES = {
   Australia: "AU", Austria: "AT", Belgium: "BE", Canada: "CA", China: "CN", Czechia: "CZ", Denmark: "DK", France: "FR",
   Germany: "DE", "Hong Kong": "HK", India: "IN", Ireland: "IE", Israel: "IL", Italy: "IT", Japan: "JP", Lithuania: "LT", Malaysia: "MY",
-  Netherlands: "NL", Poland: "PL", Slovakia: "SK", "South Korea": "KR", Spain: "ES", Sweden: "SE",
+  Netherlands: "NL", Poland: "PL", Singapore: "SG", Slovakia: "SK", "South Korea": "KR", Spain: "ES", Sweden: "SE",
   Switzerland: "CH", Taiwan: "TW", Thailand: "TH", Ukraine: "UA", "United Kingdom": "GB", "United States": "US", Vietnam: "VN",
 };
 
