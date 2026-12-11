@@ -37,7 +37,6 @@ h1 {
   letter-spacing: 0.02em;
   margin: 18px 0 14px;
 }
-.lede { font: italic 400 20px/1.4 var(--serif); color: var(--muted); margin: 0; }
 
 /* Toolbar */
 .toolbar {

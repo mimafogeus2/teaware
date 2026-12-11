@@ -425,7 +425,7 @@ const SHOPS = [
     "name": "Meetea",
     "url": "https://store.meetea.cz/en/teaware/",
     "status": "ok",
-    "country": "Czechia",
+    "country": "Czech Republic",
     "sellerType": "gallery",
     "items": [
       "teapot",
@@ -747,7 +747,7 @@ const SHOPS = [
     "name": "sageteaware",
     "url": "https://sageteaware.com/",
     "status": "ok",
-    "country": "Czechia",
+    "country": "Czech Republic",
     "sellerType": "gallery",
     "items": [
       "teapot",
@@ -1920,7 +1920,7 @@ const SHOPS = [
     "name": "Keramika z lesa",
     "url": "https://www.keramikazlesa.cz/cajova-keramika",
     "status": "ok",
-    "country": "Czechia",
+    "country": "Czech Republic",
     "sellerType": "artist",
     "items": [
       "teapot",
@@ -2022,7 +2022,7 @@ const SHOPS = [
     "name": "Raw Soul",
     "url": "https://www.rawsoul.cz/en/ceramics/",
     "status": "ok",
-    "country": "Czechia",
+    "country": "Czech Republic",
     "sellerType": "gallery",
     "items": [
       "gaiwan",
@@ -2243,7 +2243,7 @@ const SHOPS = [
     "name": "PS pottery",
     "url": "https://www.petrsklenickapottery.com/shop",
     "status": "ok",
-    "country": "Czechia",
+    "country": "Czech Republic",
     "sellerType": "artist",
     "items": [
       "teapot",
@@ -3231,7 +3231,7 @@ const SHOPS = [
     "name": "Care for teaware",
     "url": "https://careforteaware.com/",
     "status": "ok",
-    "country": "Czechia",
+    "country": "Czech Republic",
     "sellerType": "gallery",
     "items": [
       "chawan",
@@ -3585,7 +3585,7 @@ const SHOPS = [
     "name": "Hanka Vrbicová",
     "url": "https://hankavrbicova.cz/shop/",
     "status": "ok",
-    "country": "Czechia",
+    "country": "Czech Republic",
     "sellerType": "artist",
     "items": [
       "teapot",
@@ -4735,7 +4735,7 @@ const SHOPS = [
     "name": "Pots and Tea",
     "url": "https://www.potsandtea.com/shop?Category=All",
     "status": "ok",
-    "country": "Czechia",
+    "country": "Czech Republic",
     "sellerType": "artist",
     "items": [
       "teapot",
@@ -6167,7 +6167,7 @@ const SHOPS = [
     "name": "T Shop (The Tea SHOP)",
     "url": "https://www.tshopny.com/teaware",
     "status": "ok",
-    "country": "USA",
+    "country": "United States",
     "sellerType": "teashop",
     "items": [
       "teapot",
@@ -6284,7 +6284,7 @@ const SHOPS = [
     "name": "Comins Tea",
     "url": "https://cominstea.com/collections/taiwanese-teaware",
     "status": "ok",
-    "country": "UK",
+    "country": "United Kingdom",
     "sellerType": "teashop",
     "items": [
       "teapot",
@@ -7554,7 +7554,7 @@ const SHOPS = [
     "name": "Contemporary Ceramics (Craft Potters Association)",
     "url": "https://www.contemporaryceramics.uk/product-category/drinking-vessels/",
     "status": "ok",
-    "country": "UK",
+    "country": "United Kingdom",
     "sellerType": "gallery",
     "items": [
       "cup",
@@ -7654,7 +7654,7 @@ const SHOPS = [
     "name": "Goldmark Gallery",
     "url": "https://www.goldmarkart.com/pages/category-listing-artists",
     "status": "ok",
-    "country": "UK",
+    "country": "United Kingdom",
     "sellerType": "gallery",
     "items": [
       "teapot",
@@ -7750,7 +7750,7 @@ const SHOPS = [
     "name": "CeramicARTyson (Mark Tyson)",
     "url": "https://www.ceramicartyson.com/chawans-tea-bowls-by-mark-tyson",
     "status": "ok",
-    "country": "USA",
+    "country": "United States",
     "sellerType": "gallery",
     "items": [
       "chawan",
@@ -7854,7 +7854,7 @@ const SHOPS = [
     "name": "Tezumi",
     "url": "https://www.tezumi.com/",
     "status": "ok",
-    "country": "USA",
+    "country": "United States",
     "sellerType": "teashop",
     "items": [
       "teapot",
@@ -7963,7 +7963,7 @@ const SHOPS = [
     "name": "Kettl",
     "url": "https://kettl.co/collections/ceramics",
     "status": "ok",
-    "country": "USA",
+    "country": "United States",
     "sellerType": "teashop",
     "items": [
       "teapot",
@@ -8073,7 +8073,7 @@ const SHOPS = [
     "name": "Tea Dealers & Ceramics",
     "url": "https://www.teadealers.com/pages/artists",
     "status": "ok",
-    "country": "USA",
+    "country": "United States",
     "sellerType": "teashop",
     "items": [
       "cup",
@@ -9518,7 +9518,7 @@ const SHOPS = [
     "name": "Jan Pávek pottery",
     "url": "https://www.janpavekpottery.com/",
     "status": "ok",
-    "country": "Czechia",
+    "country": "Czech Republic",
     "sellerType": "artist",
     "items": [
       "teapot",
@@ -10302,7 +10302,7 @@ const SHOPS = [
     "name": "Keramika Sofie (Soňa Vaňková)",
     "url": "https://www.keramikasofieeshop.cz/cajova/",
     "status": "ok",
-    "country": "Czechia",
+    "country": "Czech Republic",
     "sellerType": "artist",
     "items": [
       "teapot",
@@ -10343,7 +10343,7 @@ const SHOPS = [
     "name": "MalvaCeramicArt (Daria Miroshnychenko)",
     "url": "https://www.etsy.com/shop/MalvaCeramicArt",
     "status": "blocked",
-    "country": "Czechia",
+    "country": "Czech Republic",
     "sellerType": "artist",
     "items": [
       "teapot",
@@ -10381,7 +10381,7 @@ const SHOPS = [
     "name": "Monogramista HF (František Hynšt)",
     "url": "https://www.fler.cz/shop/monogramista-hf?ucat=154278",
     "status": "blocked",
-    "country": "Czechia",
+    "country": "Czech Republic",
     "sellerType": "artist",
     "items": [
       "teapot",

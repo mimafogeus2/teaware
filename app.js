@@ -4,9 +4,9 @@ const MAX_VISIBLE_ARTISTS = 8;
 const PRICE_SIGNS = { 1: "$", 2: "$$", 3: "$$$" };
 
 const COUNTRY_CODES = {
-  Australia: "AU", Austria: "AT", Belgium: "BE", Canada: "CA", China: "CN", Czechia: "CZ", Denmark: "DK", France: "FR",
+  Australia: "AU", Austria: "AT", Belgium: "BE", Canada: "CA", China: "CN", "Czech Republic": "CZ", Denmark: "DK", France: "FR",
   Germany: "DE", "Hong Kong": "HK", India: "IN", Ireland: "IE", Israel: "IL", Italy: "IT", Japan: "JP", Lithuania: "LT", Malaysia: "MY",
-  Netherlands: "NL", Poland: "PL", Singapore: "SG", Slovakia: "SK", "South Korea": "KR", Spain: "ES", Sweden: "SE",
+  Netherlands: "NL", Norway: "NO", Poland: "PL", Singapore: "SG", Slovakia: "SK", "South Korea": "KR", Spain: "ES", Sweden: "SE",
   Switzerland: "CH", Taiwan: "TW", Thailand: "TH", Ukraine: "UA", "United Kingdom": "GB", "United States": "US", Vietnam: "VN",
 };
 
@@ -187,7 +187,5 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") closeFilters();
 });
 
-const makerCount = SHOPS.reduce((n, s) => n + s.artists.length, 0);
-$("lede").textContent = SHOPS.length + " shops · " + makerCount + " makers";
 $("updated").textContent = "updated " + CATALOG_UPDATED;
 render();
