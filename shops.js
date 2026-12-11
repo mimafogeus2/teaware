@@ -10414,5 +10414,79 @@ const SHOPS = [
       }
     ],
     "bookmarks": []
+  },
+  {
+    "key": "lanseteahouse.com",
+    "name": "Lan Se Tea House",
+    "url": "https://www.lanseteahouse.com/en/shop/category/teaware-192",
+    "status": "ok",
+    "country": "Belgium",
+    "sellerType": "teashop",
+    "items": [
+      "teapot",
+      "gaiwan",
+      "cup",
+      "pitcher",
+      "tray",
+      "accessories"
+    ],
+    "traditions": [
+      "gongfu"
+    ],
+    "materials": [
+      "stoneware",
+      "porcelain",
+      "wood-fired",
+      "wood"
+    ],
+    "price": 2,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": true,
+    "vintage": false,
+    "description": "Brussels gongfu cha teahouse (behind the L'Heure Bleue tea shop) selling aged pu-erh, Liu Bao and oolongs alongside small-batch teaware by named European ceramicists: wood-fired gaiwans, cups, cha hai, tea boats and teapots, plus carved wooden tea scoops.",
+    "trust": "unknown",
+    "ratings": [],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Vaclav Dusek",
+        "url": "https://www.lanseteahouse.com/en/shop/teaware-192/gaiwan-001-vaclav-dusek-cz-1944",
+        "note": "wood-fired gaiwans, cups and cha hai, Czech"
+      },
+      {
+        "name": "Jeremy Keala",
+        "url": "https://www.lanseteahouse.com/en/shop/teaware-192/tasse-006-jeremy-keala-fr-us-1930",
+        "note": "tea cups, French/American"
+      },
+      {
+        "name": "Andrzej Bero",
+        "url": "https://www.lanseteahouse.com/en/shop/teaware-192/bateau-a-the-001-andrzej-bero-pl-1910",
+        "note": "tea boats and cups, Polish"
+      },
+      {
+        "name": "Inge Nielsen",
+        "url": "https://www.lanseteahouse.com/en/shop/teaware-192/theiere-inge-nielsen-dk-1908",
+        "note": "teapot, Danish"
+      },
+      {
+        "name": "Miroslav Zimmermann",
+        "url": "https://www.lanseteahouse.com/en/shop/teaware-192/tasse-001-miroslav-zimmermann-cz-1942",
+        "note": "wood-fired cups, Czech"
+      },
+      {
+        "name": "Vlastimil Hanuš",
+        "url": "https://www.lanseteahouse.com/en/shop/teaware-192/teascoop-003-vlastimil-hanus-cz-1960",
+        "note": "tea scoops, Czech"
+      },
+      {
+        "name": "Mihai Teascoop",
+        "url": "https://www.lanseteahouse.com/en/shop/teaware-192/teascoop-001-mihai-teascoop-cz-1939",
+        "note": "carved wooden tea scoops, Czech"
+      }
+    ],
+    "image": "images/lanseteahouse-com.jpg",
+    "bookmarks": []
   }
 ];
