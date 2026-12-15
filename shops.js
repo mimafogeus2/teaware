@@ -10456,5 +10456,429 @@ const SHOPS = [
     ],
     "image": "images/io-te-dk.jpg",
     "bookmarks": []
+  },
+  {
+    "key": "namistudio.pl",
+    "name": "nami studio",
+    "url": "https://www.namistudio.pl/category/teaware",
+    "status": "ok",
+    "country": "Poland",
+    "sellerType": "artist",
+    "items": [
+      "teapot",
+      "cup",
+      "pitcher",
+      "chawan",
+      "accessories"
+    ],
+    "traditions": [
+      "japanese",
+      "gongfu"
+    ],
+    "materials": [
+      "stoneware"
+    ],
+    "price": 1,
+    "handmade": "handmade",
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Polish two-person studio making Japanese-inspired wheel-thrown stoneware: shiboridashi, chahai, yunomi and small teacups, matcha bowls, kurinuki cups and tea scoops, often with chattered decoration or tenmoku and rice-white glazes.",
+    "trust": "unknown",
+    "ratings": [],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Mateusz Pascal Łotocki",
+        "url": "https://www.namistudio.pl/category/teaware",
+        "note": "co-founder, Polish"
+      },
+      {
+        "name": "Elka Kosek",
+        "url": "https://www.namistudio.pl/category/teaware",
+        "note": "co-founder, Polish"
+      }
+    ],
+    "image": "images/namistudio-pl.jpg",
+    "bookmarks": []
+  },
+  {
+    "key": "rejartur.pl",
+    "name": "The Ceramic Works of Artur Rej",
+    "url": "https://www.rejartur.pl/katalog",
+    "status": "ok",
+    "country": "Poland",
+    "sellerType": "artist",
+    "items": [
+      "teapot",
+      "gaiwan",
+      "cup",
+      "pitcher",
+      "chawan",
+      "jar",
+      "tray"
+    ],
+    "traditions": [
+      "gongfu",
+      "japanese"
+    ],
+    "materials": [
+      "stoneware",
+      "porcelain"
+    ],
+    "price": 2,
+    "handmade": "handmade",
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Potter in Lower Silesia making short runs of wheel-thrown stoneware and porcelain teaware: gaiwans, shiboridashi, hohin, kyusu and small teapots, yuzamashi, cups, chawan, tea jars and tea boats. The catalog lists each piece with capacity and price; orders go by email or WhatsApp, and there is a showroom at the home studio.",
+    "trust": "unknown",
+    "ratings": [],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Artur Rej",
+        "url": "https://www.rejartur.pl/katalog",
+        "note": "gaiwans, shiboridashi, hohin and kyusu, Polish"
+      }
+    ],
+    "image": "images/rejartur-pl.jpg",
+    "bookmarks": []
+  },
+  {
+    "key": "pinkoi.com/void",
+    "name": "Shi Tu Youqing Pottery Studio",
+    "url": "https://en.pinkoi.com/store/void",
+    "status": "ok",
+    "country": "Taiwan",
+    "sellerType": "marketplace",
+    "items": [
+      "teapot",
+      "gaiwan",
+      "cup"
+    ],
+    "traditions": [
+      "gongfu"
+    ],
+    "materials": [
+      "porcelain",
+      "celadon",
+      "wood-fired"
+    ],
+    "price": 2,
+    "handmade": "handmade",
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Hualien mountain studio with its own wood kiln, on Pinkoi: hand-built wood-fired teapots and personal pots, a white porcelain gaiwan set and teacups in ash and celadon glazes, plus wood-fired coffee cups.",
+    "trust": "unknown",
+    "ratings": [
+      {
+        "source": "Pinkoi",
+        "rating": 5,
+        "scale": 5,
+        "count": 11,
+        "url": "https://en.pinkoi.com/store/void"
+      }
+    ],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Shi Tu Youqing Pottery Studio",
+        "url": "https://en.pinkoi.com/store/void",
+        "note": "wood-fired teapots and cups, Hualien, Taiwanese"
+      }
+    ],
+    "image": "images/pinkoi-com-void.jpg",
+    "bookmarks": []
+  },
+  {
+    "key": "pinkoi.com/ruichen0331",
+    "name": "Li Wen-rui (ruichen0331)",
+    "url": "https://en.pinkoi.com/store/ruichen0331",
+    "status": "ok",
+    "country": "Taiwan",
+    "sellerType": "marketplace",
+    "items": [
+      "teapot",
+      "gaiwan",
+      "cup",
+      "pitcher",
+      "chawan",
+      "jar"
+    ],
+    "traditions": [
+      "gongfu",
+      "japanese"
+    ],
+    "materials": [
+      "stoneware",
+      "celadon",
+      "wood-fired"
+    ],
+    "price": 2,
+    "handmade": "handmade",
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Pinkoi shop of Yingge ceramicist Li Wen-rui, known for glaze work (tenmoku, oil-spot, Shino, Ru, celadon) and newer wood-fired pieces: hand-thrown teapots, easy-pour gaiwans, fair cups, cups, tenmoku tea bowls and tea caddies.",
+    "trust": "unknown",
+    "ratings": [
+      {
+        "source": "Pinkoi",
+        "rating": 5,
+        "scale": 5,
+        "count": 29,
+        "url": "https://en.pinkoi.com/store/ruichen0331"
+      }
+    ],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Li Wen-rui",
+        "url": "https://en.pinkoi.com/store/ruichen0331",
+        "note": "glaze-focused teapots, gaiwans and tenmoku bowls, Yingge, Taiwanese"
+      }
+    ],
+    "image": "images/pinkoi-com-ruichen0331.jpg",
+    "bookmarks": []
+  },
+  {
+    "key": "pinkoi.com/erezyuyifang",
+    "name": "Yu Hua-yu (yuhuayuart)",
+    "url": "https://en.pinkoi.com/store/erezyuyifang",
+    "status": "ok",
+    "country": "Taiwan",
+    "sellerType": "marketplace",
+    "items": [
+      "teapot",
+      "cup",
+      "accessories"
+    ],
+    "traditions": [
+      "gongfu"
+    ],
+    "materials": [
+      "stoneware",
+      "porcelain"
+    ],
+    "price": 3,
+    "handmade": "handmade",
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Pinkoi shop of Yingge-trained potter Yu Hua-yu, focused on kiln effects: Shino-glaze and ash-glaze teapots and small master cups (50-80 ml), some gold-gilded, plus hand-pinched tea pets.",
+    "trust": "unknown",
+    "ratings": [
+      {
+        "source": "Pinkoi",
+        "rating": 5,
+        "scale": 5,
+        "count": 11,
+        "url": "https://en.pinkoi.com/store/erezyuyifang"
+      }
+    ],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Yu Hua-yu",
+        "url": "https://en.pinkoi.com/store/erezyuyifang",
+        "note": "Shino and ash-glaze teapots and master cups, Taiwanese"
+      }
+    ],
+    "image": "images/pinkoi-com-erezyuyifang.jpg",
+    "bookmarks": []
+  },
+  {
+    "key": "pinkoi.com/pingfanpottery",
+    "name": "P & F Ceramic Designs (Xiao Ping Fan)",
+    "url": "https://en.pinkoi.com/store/pingfanpottery",
+    "status": "ok",
+    "country": "Taiwan",
+    "sellerType": "marketplace",
+    "items": [
+      "teapot",
+      "gaiwan",
+      "kettle",
+      "jar"
+    ],
+    "traditions": [
+      "gongfu"
+    ],
+    "materials": [
+      "stoneware",
+      "wood-fired"
+    ],
+    "price": 2,
+    "handmade": "handmade",
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Taiwanese pottery studio (since 2015) selling handmade wood-fired and rust-glazed teaware on Pinkoi: side-handle teapots, gaiwans, clay water-boiling kettles and tea caddies.",
+    "trust": "good",
+    "ratings": [
+      {
+        "source": "Pinkoi",
+        "rating": 5,
+        "scale": 5,
+        "count": 150,
+        "url": "https://en.pinkoi.com/store/pingfanpottery"
+      }
+    ],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [],
+    "image": "images/pinkoi-com-pingfanpottery.jpg",
+    "bookmarks": []
+  },
+  {
+    "key": "pinkoi.com/scrappycoco",
+    "name": "scrappycoco",
+    "url": "https://en.pinkoi.com/store/scrappycoco",
+    "status": "ok",
+    "country": "Taiwan",
+    "sellerType": "marketplace",
+    "items": [
+      "gaiwan"
+    ],
+    "traditions": [
+      "gongfu"
+    ],
+    "materials": [
+      "stoneware"
+    ],
+    "price": null,
+    "handmade": "handmade",
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Taiwanese wheel-throwing potter on Pinkoi making glazed covered tea bowls (gaiwans) in soft drip glazes.",
+    "trust": "unknown",
+    "ratings": [
+      {
+        "source": "Pinkoi",
+        "rating": 5,
+        "scale": 5,
+        "count": 2,
+        "url": "https://en.pinkoi.com/store/scrappycoco"
+      }
+    ],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [],
+    "image": "images/pinkoi-com-scrappycoco.jpg",
+    "bookmarks": []
+  },
+  {
+    "key": "pinkoi.com/tingyitang",
+    "name": "Ting Yi Tang",
+    "url": "https://en.pinkoi.com/store/tingyitang",
+    "status": "ok",
+    "country": "China",
+    "sellerType": "marketplace",
+    "items": [
+      "gaiwan"
+    ],
+    "traditions": [
+      "gongfu"
+    ],
+    "materials": [
+      "wood-fired"
+    ],
+    "price": null,
+    "handmade": "handmade",
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Fujian ceramic painter's Pinkoi brand (founded 2016) selling hand-painted ceramics, including wood-fired gaiwans with painted landscapes.",
+    "trust": "unknown",
+    "ratings": [],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Tinghua",
+        "url": "https://en.pinkoi.com/store/tingyitang",
+        "note": "hand-painted wood-fired gaiwans, Fujian"
+      }
+    ],
+    "image": "images/pinkoi-com-tingyitang.jpg",
+    "bookmarks": []
+  },
+  {
+    "key": "pinkoi.com/chan-le",
+    "name": "chan-le",
+    "url": "https://en.pinkoi.com/store/chan-le",
+    "status": "ok",
+    "country": "Taiwan",
+    "sellerType": "marketplace",
+    "items": [
+      "jar",
+      "cup"
+    ],
+    "traditions": [
+      "gongfu"
+    ],
+    "materials": [
+      "stoneware",
+      "celadon"
+    ],
+    "price": 1,
+    "handmade": "handmade",
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Taiwanese potter on Pinkoi known for handmade tea caddies in iron, feldspar-soda, crater and celadon glazes, shaped like urns, pomelos and ocarinas, plus a few glazed covered cups.",
+    "trust": "good",
+    "ratings": [
+      {
+        "source": "Pinkoi",
+        "rating": 4.9,
+        "scale": 5,
+        "count": 65,
+        "url": "https://en.pinkoi.com/store/chan-le"
+      }
+    ],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [],
+    "image": "images/pinkoi-com-chan-le.jpg",
+    "bookmarks": []
+  },
+  {
+    "key": "pinkoi.com/tjt",
+    "name": "Tsun Jen Toung Ceramics",
+    "url": "https://en.pinkoi.com/store/tjt",
+    "status": "ok",
+    "country": "Taiwan",
+    "sellerType": "marketplace",
+    "items": [
+      "teapot",
+      "gaiwan",
+      "cup"
+    ],
+    "traditions": [
+      "gongfu"
+    ],
+    "materials": [
+      "porcelain",
+      "stoneware"
+    ],
+    "price": 2,
+    "handmade": "mixed",
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Taiwanese ceramics workshop (30+ years) selling gongfu teaware on Pinkoi: 'frozen jade' white porcelain pots and covered cups, doucai-painted teapot sets, paired cups and charcoal-black pottery pot sets.",
+    "trust": "unknown",
+    "ratings": [
+      {
+        "source": "Pinkoi",
+        "rating": 5,
+        "scale": 5,
+        "count": 12,
+        "url": "https://en.pinkoi.com/store/tjt"
+      }
+    ],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [],
+    "image": "images/pinkoi-com-tjt.jpg",
+    "bookmarks": []
   }
 ];
