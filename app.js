@@ -79,7 +79,6 @@ function tagsFor(shop) {
   for (const t of shop.traditions) tags.push(el("li", {}, label("traditions", t)));
   if (shop.vintage) tags.push(el("li", {}, "Vintage"));
   if (shop.sellsTea) tags.push(el("li", {}, "Sells tea"));
-  if (shop.empty) tags.push(el("li", { class: "flag" }, "Currently empty"));
   if (shop.status === "blocked") tags.push(el("li", { class: "flag", title: "The site blocked automated checks; details may be incomplete" }, "Unverified"));
   return tags;
 }
@@ -147,6 +146,7 @@ function renderShops() {
   $("shops").className = "shops " + state.view;
   $("result-count").textContent = results.length === SHOPS.length ? SHOPS.length + " shops" : results.length + " of " + SHOPS.length + " shops";
   $("empty-state").hidden = results.length > 0;
+  $("random").disabled = results.length === 0;
 }
 
 function render() {
@@ -161,6 +161,14 @@ function clearAll() {
   render();
 }
 
+// Opens a random shop from the current (filtered) results in a new tab.
+function pickRandom() {
+  const results = applyAll(SHOPS, state);
+  if (results.length === 0) return;
+  const shop = results[Math.floor(Math.random() * results.length)];
+  window.open(shop.url, "_blank", "noopener");
+}
+
 function setView(view) {
   state.view = view;
   $("view-grid").setAttribute("aria-pressed", view === "grid");
@@ -173,6 +181,7 @@ $("sort").addEventListener("change", (e) => { state.sort = e.target.value; rende
 $("view-grid").addEventListener("click", () => setView("grid"));
 $("view-list").addEventListener("click", () => setView("list"));
 $("clear").addEventListener("click", clearAll);
+$("random").addEventListener("click", pickRandom);
 $("clear-2").addEventListener("click", clearAll);
 $("filters-toggle").addEventListener("click", (e) => {
   const open = $("filters").classList.toggle("open");

@@ -14,7 +14,7 @@ const FILTER_GROUPS = [
   { id: "trust", title: "Reputation", options: { good: "Well reviewed", mixed: "Mixed reviews", poor: "Poor reviews", unknown: "Too few reviews" } },
   { id: "handmade", title: "Making", options: { handmade: "Handmade", mixed: "Mixed", mass: "Mass-produced" } },
   { id: "country", title: "Country", options: null }, // options come from the data
-  { id: "flags", title: "Also", options: { sellsTea: "Also sells tea", vintage: "Vintage / antique", empty: "Currently empty", unverified: "Unverified" } },
+  { id: "flags", title: "Also", options: { sellsTea: "Also sells tea", vintage: "Vintage / antique", unverified: "Unverified" } },
 ];
 
 // The values a shop has for a filter group, as strings.
@@ -23,7 +23,6 @@ function shopValues(shop, groupId) {
     const flags = [];
     if (shop.sellsTea) flags.push("sellsTea");
     if (shop.vintage) flags.push("vintage");
-    if (shop.empty) flags.push("empty");
     if (shop.status === "blocked") flags.push("unverified");
     return flags;
   }
