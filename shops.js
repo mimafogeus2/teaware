@@ -10488,5 +10488,138 @@ const SHOPS = [
     ],
     "image": "images/lanseteahouse-com.jpg",
     "bookmarks": []
+  },
+  {
+    "key": "mitchiburg.com",
+    "name": "Mitch Iburg Ceramics",
+    "url": "https://www.mitchiburg.com/online-store",
+    "status": "ok",
+    "country": "United States",
+    "sellerType": "artist",
+    "items": [
+      "teapot",
+      "gaiwan",
+      "cup",
+      "pitcher",
+      "chawan",
+      "tray",
+      "accessories"
+    ],
+    "traditions": [
+      "gongfu",
+      "japanese"
+    ],
+    "materials": [
+      "stoneware",
+      "wood-fired"
+    ],
+    "price": 3,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": false,
+    "vintage": false,
+    "description": "Minnesota potter working with foraged clays, stone and glacial debris: gongfu teapots, kyusu, shiboridashi, gaiwans, gong dao bei, cups, chawan, teapot holders and lid rests in iron and ash glazes, alongside sculpture and tableware.",
+    "trust": "unknown",
+    "ratings": [],
+    "reputation": "",
+    "reputationUrl": "",
+    "artists": [
+      {
+        "name": "Mitch Iburg",
+        "url": "https://www.mitchiburg.com/online-store",
+        "note": "foraged-clay gongfu teapots, gaiwans and chawan, American"
+      }
+    ],
+    "image": "images/mitchiburg-com.jpg",
+    "bookmarks": []
+  },
+  {
+    "key": "io-te.dk",
+    "name": "io いほ",
+    "url": "https://www.io-te.dk/en/",
+    "status": "ok",
+    "country": "Denmark",
+    "sellerType": "teashop",
+    "items": [
+      "teapot",
+      "cup",
+      "chawan",
+      "gaiwan",
+      "tray",
+      "jar",
+      "kettle",
+      "accessories"
+    ],
+    "traditions": [
+      "japanese",
+      "gongfu"
+    ],
+    "materials": [
+      "stoneware",
+      "porcelain",
+      "wood-fired",
+      "glass",
+      "metal",
+      "wood"
+    ],
+    "price": 3,
+    "handmade": "handmade",
+    "empty": false,
+    "sellsTea": true,
+    "vintage": false,
+    "description": "Copenhagen Japanese teahouse selling organic and natural-farmed Japanese teas alongside teaware by named makers: kyusu and teapots, yunomi, chawan, gaiwans, metal tea caddies, urushi trays, chashaku and tetsubin.",
+    "trust": "unknown",
+    "ratings": [],
+    "reputation": "Well rated as a teahouse (4.9 from 76 Google/Facebook reviews, per Intravel); no teaware-specific reviews found.",
+    "reputationUrl": "https://intravel.net/copenhagen/restaurants-cafes/io",
+    "artists": [
+      {
+        "name": "Hikaru Nakada",
+        "url": "https://www.io-te.dk/en/categories/hikaru-nakada-ceramics/",
+        "note": "unglazed and porcelain kyusu"
+      },
+      {
+        "name": "Mitch Iburg",
+        "url": "https://www.io-te.dk/en/categories/ceramics/mitch-iburg-en/",
+        "note": "gaiwans, shiboridashi, cups and chawan, American"
+      },
+      {
+        "name": "Yukari Hotta",
+        "url": "https://www.io-te.dk/en/categories/yukari-hotta-ceramics/",
+        "note": "yunomi and chawan"
+      },
+      {
+        "name": "Ruiko Kitamura",
+        "url": "https://www.io-te.dk/en/categories/ruiko-kitamura/",
+        "note": "small teacups"
+      },
+      {
+        "name": "Gerner Jahncke",
+        "url": "https://www.io-te.dk/en/categories/gerner-jahncke-glassware/",
+        "note": "glass chawan and cups"
+      },
+      {
+        "name": "Cotoji (Naomi Hayashi)",
+        "url": "https://www.io-te.dk/en/categories/cotoji-works/",
+        "note": "copper, brass and silver tea caddies, saucers"
+      },
+      {
+        "name": "Kōbō Eramu",
+        "url": "https://www.io-te.dk/en/categories/kobo-eramu-works/",
+        "note": "urushi lacquer tea trays and saucers"
+      },
+      {
+        "name": "Akiko Ken Made",
+        "url": "https://www.io-te.dk/en/categories/akiko-ken-made-works/",
+        "note": "tea canisters"
+      },
+      {
+        "name": "Marina Kawata",
+        "url": "https://www.io-te.dk/en/categories/marina-kawata-works/",
+        "note": "chashaku tea scoops"
+      }
+    ],
+    "image": "images/io-te-dk.jpg",
+    "bookmarks": []
   }
 ];
